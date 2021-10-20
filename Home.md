@@ -1,6 +1,6 @@
 Welcome to the Startup wiki!
 
-latest_version: [![GitHub release (latest by date)](https://img.shields.io/github/v/release/evilmouth/startup)](https://github.com/EvilMouth/Startup/releases/)
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/evilmouth/startup?label=latest_version)](https://github.com/EvilMouth/Startup/releases/)
 
 ## 引入
 
