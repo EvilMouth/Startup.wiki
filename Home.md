@@ -8,25 +8,25 @@ Welcome to the Startup wiki!
 // in root/build.gradle
 buildscript {
     ext {
-        startup_version = latest_version
+        startup_version = <latest_version>
     }
     repositories {
-        maven { url 'https://jitpack.io' }
+        mavenCentral()
     }
     dependencies {
-        classpath "com.github.evilmouth.startup:core-plugin:$startup_version"
+        classpath "net.evilmouth.startup-core-plugin:$startup_version"
     }
 }
 
 allprojects {
     repositories {
-        maven { url 'https://jitpack.io' }
+        mavenCentral()
     }
 }
 
 // in each module/build.gradle
 dependencies {
-    implementation "com.github.evilmouth.startup:core:$startup_version"
+    implementation "net.evilmouth.startup-core:$startup_version"
 }
 
 // in app/build.gradle
